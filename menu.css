@@ -1,0 +1,179 @@
+*{
+    font-family: "Iosevka Charon", monospace;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(./backmenu6.jpeg);
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+}
+.bigcard{
+    background-color: rgba(195, 177, 138, 0.6);
+    width: 85%;
+    margin: 40px auto;
+    padding: 30px;
+    border: 2px solid rgba(235, 183, 183, 0.5);
+    backdrop-filter: blur(2px);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.card{
+    width: 900px;
+    border: 1px solid wheat;
+    margin: 10px auto;
+    display: flex;
+}
+.cardh{
+    color: #581C26;
+}
+.cardh h1{
+    font-size: 70px;
+    font-weight: bold;
+}
+.cardh p{
+    margin-top: 15px;
+    font-size: 40px;
+    font-weight: bold;
+}
+.cardp{
+    margin: 25px 50px;
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border-right: 5px solid #581C26;
+    padding: 30px;
+}
+.cardp button{
+    width: 245px;
+    background-color: #581C26;
+    font-size: 25px;
+    font-weight: bold;
+    color: #f1dca7;
+    padding: 5px;
+    border-radius: 10px;
+}
+.cardp img{
+    margin: 10px 5px 10px 5px;
+    width: 245px;
+    height: 250px;
+    object-fit: cover;
+}
+.cardt{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 1205px;
+    margin: 45px 15px 25px 5px;
+    padding: 30px;
+}
+.cardt ul{
+    margin: auto;
+    color: #581C26;
+}
+.cardt ul h3{
+    text-align: start;
+    font-weight: bold;
+    font-size: 25px;
+}
+.cardt ul p{
+    color: #4f0d258a;
+    text-align: start;
+    font-weight: bold;
+    font-size: 15px;
+}
+.bu{
+    margin-top: 30px;
+    width: 450px;
+    height: 60px;
+    background-color: #581C26;
+    color: #f1dca7;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 25px;
+    border: 2px solid wheat;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.bu:hover {
+    background-color: #e2c1b3;
+}
+@media (max-width: 768px) {
+
+  .card {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cardp {
+    width: 100%;
+    border-right: none;
+    border-bottom: 4px solid #581C26;
+    align-items: center;
+    margin: 0;
+  }
+
+  .cardt {
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+  }
+
+  .cardh h1 {
+    font-size: 45px;
+  }
+
+  .cardh p {
+    font-size: 25px;
+  }
+
+  .bu {
+    width: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .bigcard {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .cardh h1 {
+    font-size: 30px;
+  }
+
+  .cardh p {
+    font-size: 18px;
+  }
+
+  .cardp img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .cardp button {
+    width: 200px;
+    font-size: 18px;
+  }
+
+  .cardt ul h3 {
+    font-size: 18px;
+  }
+
+  .cardt ul p {
+    font-size: 14px;
+  }
+
+  .bu {
+    width: 200px;
+  }
+}
